@@ -1,0 +1,48 @@
+{
+  "name": "better-site-swiper",
+  "version": "0.1.0",
+  "description": "Pi package + skill for cloning authenticated websites into local visual replicas with Playwright, optimized for NixOS / system-browser workflows.",
+  "keywords": [
+    "pi-package",
+    "pi-skill",
+    "playwright",
+    "site-clone",
+    "mirroring",
+    "visual-audit",
+    "nixos"
+  ],
+  "license": "MIT",
+  "author": "conpiracy",
+  "homepage": "https://github.com/conpiracy/better-site-swiper",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/conpiracy/better-site-swiper.git"
+  },
+  "bugs": {
+    "url": "https://github.com/conpiracy/better-site-swiper/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "README.md",
+    "LICENSE",
+    "skills"
+  ],
+  "scripts": {
+    "auth": "node skills/better-site-swiper/scripts/open-auth.js",
+    "capture": "node skills/better-site-swiper/scripts/capture.js",
+    "crawl": "node skills/better-site-swiper/scripts/crawl.js",
+    "assets": "node skills/better-site-swiper/scripts/assets.js",
+    "build": "node skills/better-site-swiper/scripts/build-local.js",
+    "serve": "node skills/better-site-swiper/scripts/serve.js"
+  },
+  "pi": {
+    "skills": [
+      "./skills"
+    ]
+  },
+  "dependencies": {
+    "playwright": "^1.58.2"
+  }
+}

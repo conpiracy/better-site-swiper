@@ -1,0 +1,19 @@
+# Dependencies
+node_modules/
+
+# Local clone / capture outputs (user-generated, not part of the package)
+.auth/
+capture/
+local-site/
+*.png
+*.har
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
